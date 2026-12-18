@@ -11,9 +11,9 @@
 
 | Commits | Pull requests | Reviews | Issues |
 | ---: | ---: | ---: | ---: |
-| 3541 | 609 | 1943 | 0 |
+| 3533 | 607 | 1947 | 0 |
 
-**Languages:** JavaScript 55% · Python 11% · CSS 11% · Elixir 9% · HTML 4% · TypeScript 1%
+**Languages:** JavaScript 55% · Python 11% · CSS 10% · Elixir 9% · HTML 4% · Emacs Lisp 2%
 
 ### Charts
 
@@ -43,5 +43,5 @@
 | [exercism](https://github.com/erickgnavar/exercism) | 0 | Haskell | 2026-08-20 |
 | [github-profile-readme-stats](https://github.com/erickgnavar/github-profile-readme-stats) | 0 | Python | 2026-08-10 |
 
-_Last updated 2026-12-17 UTC._
+_Last updated 2026-12-18 UTC._
 <!-- STATS:END -->
