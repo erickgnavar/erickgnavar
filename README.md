@@ -11,7 +11,7 @@
 
 | Commits | Pull requests | Reviews | Issues |
 | ---: | ---: | ---: | ---: |
-| 3533 | 607 | 1947 | 0 |
+| 3540 | 608 | 1950 | 0 |
 
 **Languages:** JavaScript 55% · Python 11% · CSS 10% · Elixir 9% · HTML 4% · Emacs Lisp 2%
 
@@ -37,11 +37,11 @@
 
 | Repository | Stars | Language | Updated |
 | --- | ---: | --- | --- |
-| [dotfiles](https://github.com/erickgnavar/dotfiles) | 25 | Python | 2026-12-17 |
+| [dotfiles](https://github.com/erickgnavar/dotfiles) | 25 | Python | 2026-12-18 |
 | [naoshi-test](https://github.com/erickgnavar/naoshi-test) | 0 | JavaScript | 2026-10-05 |
 | [sanito](https://github.com/erickgnavar/sanito) | 3 | Elixir | 2026-08-21 |
 | [exercism](https://github.com/erickgnavar/exercism) | 0 | Haskell | 2026-08-20 |
 | [github-profile-readme-stats](https://github.com/erickgnavar/github-profile-readme-stats) | 0 | Python | 2026-08-10 |
 
-_Last updated 2026-12-18 UTC._
+_Last updated 2026-12-19 UTC._
 <!-- STATS:END -->
